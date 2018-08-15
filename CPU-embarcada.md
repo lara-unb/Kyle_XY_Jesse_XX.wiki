@@ -17,10 +17,12 @@ A versão do ROS usada é hydro e foi instalada sem ferramentas gráficas.
 A Sensoray 526 é uma placa de aquisição de dados multifunção com entradas e saídas analógicas. Neste projeto sua função principal é a leitura dos encoders. 
 
 Todos os manuais e softwares da Sensoray 526 podem ser encontrados no link abaixo:
+
 [Sensoray 526](https://github.com/lara-unb/Kyle_XY_Jesse_XX/tree/master/ref/Components%20description/Sensoray%20526)
 
 ## Alimentação
 A fonte usada para alimentar a cpu é uma PCM-50.
 
 Os manuais da fonte podem ser encontrados no seguinte link:
+
 [PCM-50](https://github.com/lara-unb/Kyle_XY_Jesse_XX/tree/master/ref/Components%20description/PCM-P50)
