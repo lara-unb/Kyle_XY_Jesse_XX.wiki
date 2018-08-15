@@ -43,5 +43,5 @@ O manipulador tem 6 graus de liberdade.
 
 >>>	Garra (6º grau):	Hitec HS-645MG
 
-### Imagem do AL51:
+### Imagem do AL5A:
 ![alt text](https://github.com/lara-unb/Kyle_XY_Jesse_XX/blob/master/ref/imagens/AL5A.jpg)
