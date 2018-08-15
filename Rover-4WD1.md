@@ -4,6 +4,8 @@ O Rover possui 4 motores e todo feito em alumínio. Dois dos motores possuem enc
 ### Imagem do Rover
 ![](https://github.com/lara-unb/Kyle_XY_Jesse_XX/blob/master/ref/imagens/a4wd01.jpg)
 
+Mais informações no link
+
 ## Sabertooth Motor Controller
 ### Conexões
 Os motores são conectados em paralelo nas entradadas M1A e M1B. 
