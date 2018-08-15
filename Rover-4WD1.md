@@ -16,3 +16,4 @@ Os terminais 0V e 5V podem ser usados para fornecer carga a elementos que não e
 * Modo entrada analógica - é ligado com os switches 1 e 2 para cima. Recebera sinais de 0V a 5V sendo que 2.5V é onde os motores ficam parados.
 * Modo misto - é ativado quando o switch 4 está para cima. Quando ele é ativado S1 controla o movimento para frente e para traz e S2 o movimento de giro.
 * Switch 5 - para baixo a resposta é exponencial, para cima linear.
+* Switch 6 - para cima os sinais de entrada devem 0V a 5V. Para baixo os sinais vão de 1.875V até 3.125V.
