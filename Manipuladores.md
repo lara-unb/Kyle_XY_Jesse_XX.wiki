@@ -26,7 +26,7 @@ O comando acima move os dois servos começando e terminando o movimento no mesmo
 Esse comando move o servo 5 para a posição 1600 com uma taxa de 750uS por segundo. Para que se entenda melhor, com uma velocidade de 100uS por segundos o servo moverá 90° em 10s.
 
 ### Imagem da SSC-32:
-![alt text](https://github.com/lara-unb/Kyle_XY_Jesse_XX/blob/master/doc/img/SSC32_0.jpg?raw=true)
+![alt text](https://github.com/lara-unb/Kyle_XY_Jesse_XX.wiki/blob/master/img/SSC32_0.jpg?raw=true)
 
 
 O manipulador tem 6 graus de liberdade.
