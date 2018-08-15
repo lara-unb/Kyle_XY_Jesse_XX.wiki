@@ -21,11 +21,11 @@ Todos os manuais e softwares da Sensoray 526 podem ser encontrados no link abaix
 [Sensoray 526](https://github.com/lara-unb/Kyle_XY_Jesse_XX/tree/master/ref/Components%20description/Sensoray%20526)
 
 ## Alimentação
-A fonte usada para alimentar a cpu é uma PCM-50.
+A fonte usada para alimentar a cpu é uma PCM-P50.
 
 Os manuais da fonte podem ser encontrados no seguinte link:
 
-[PCM-50](https://github.com/lara-unb/Kyle_XY_Jesse_XX/tree/master/ref/Components%20description/PCM-P50)
+[PCM-P50](https://github.com/lara-unb/Kyle_XY_Jesse_XX/tree/master/ref/Components%20description/PCM-P50)
 
 ## Imagens da cpu
 ![](https://github.com/lara-unb/Kyle_XY_Jesse_XX/blob/master/ref/imagens/PC104_0.jpg)
